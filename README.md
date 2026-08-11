@@ -2,6 +2,8 @@
 
 A thread-safe, single-process in-memory key-value cache built from scratch using a HashMap and Doubly Linked List for O(1) average LRU operations, with TTL-based expiration, background cleanup, and a FastAPI REST interface.
 
+**Live Demo:** https://minicache.onrender.com/docs
+
 ## 1. Project Overview
 
 MiniCache is a small systems-focused project: it implements the core data structure behind real caches (Redis, Memcached, in-process LRU caches) without leaning on any library that does the work for you. No `OrderedDict`, no `functools.lru_cache`, no third-party cache packages — just a HashMap, a doubly linked list, a lock, and a background thread, wired together by hand.
